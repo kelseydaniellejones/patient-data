@@ -1,0 +1,5 @@
+git clone https://github.com/synthetichealth/synthea.git
+cd synthea
+./gradlew build check test
+./run_synthea
+./run_synthea -p 100 -m metabolic*
